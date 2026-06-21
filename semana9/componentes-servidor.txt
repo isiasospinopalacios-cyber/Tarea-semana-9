@@ -1,0 +1,20 @@
+Sistema operativo
+ 
+ Es el software principal que administra todo el hardware del equipo y sus recursos. Permite que otros programas se ejecuten y gestionen archivos, memoria y conexiones de red de forma ordenada.
+  
+  Node.js
+   
+   Es un entorno que permite ejecutar código JavaScript fuera del navegador, en el lado del servidor. Facilita crear aplicaciones rápidas y manejar muchas conexiones al mismo tiempo de manera eficiente.
+    
+    Aplicación server.js
+     
+     Es el archivo principal con el código que define cómo funciona el servidor. Recibe las solicitudes de los usuarios, procesa la información y envía las respuestas correspondientes.
+      
+      Puerto
+       
+       Es un número que funciona como una puerta o dirección específica dentro del servidor. Permite identificar y separar distintos servicios para que la información llegue al lugar correcto.
+        
+        Logs
+         
+         Son archivos que guardan un registro detallado de todo lo que ocurre en el sistema: accesos, errores o acciones realizadas. Ayudan a monitorear el funcionamiento y solucionar problemas si algo falla.
+         

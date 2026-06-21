@@ -1,0 +1,9 @@
+Qué ocurre cuando ejecutas node server.js.
+Qué mensaje aparece en la terminal: http:Localhost:3000 or directory
+http://Localhost:3000/estado: Nosuch file or directory
+Qué sucede cuando visitas la ruta /estado
+{
+      "estado": "Servidor funcionando",
+        "servicio": "API comunitaria"
+}
+}
